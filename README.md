@@ -8,4 +8,6 @@ The Android app for Bulkhead-Hub and Bulkhead-Pwr, the campervan power and heati
 2. Open the app with your phone on the same Wi-Fi as your Bulkhead, and tap it in the list.
 3. Type the code shown on the Bulkhead's screen.
 
+The app doesn't need the internet to work: your phone only has to be on the same Wi-Fi as the Bulkhead. You need internet to download the app and its updates, to use Fitout, and for the weather and lyrics that Bulkhead-Hub fetches. Away from that Wi-Fi, readings and alerts stop until you're back.
+
 New versions install over the old one and keep your settings.
